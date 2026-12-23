@@ -1,5 +1,7 @@
 """pfrest implementation of pfsense_vlan (interface/vlan, always applied, natural key: if + tag)."""
 
+from __future__ import annotations
+
 from typing import Any
 
 import pfrest

@@ -3,6 +3,8 @@ Apply pending pfrest changes of a domain (firewall, interface, routing, dhcp, wi
 Used with the deferred apply mode (pillar pfsense:pfrest:apply: deferred), see _utils/pfrest_module.py.
 """
 
+from __future__ import annotations
+
 import os
 from typing import Any
 

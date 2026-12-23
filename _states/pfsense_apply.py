@@ -11,6 +11,8 @@ Apply a pfrest domain once per run, after the states that changed it::
 Only needed with pillar pfsense:pfrest:apply: deferred; in immediate mode each write applies itself.
 """
 
+from __future__ import annotations
+
 from typing import Any
 
 

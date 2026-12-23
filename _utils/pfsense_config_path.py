@@ -4,6 +4,8 @@ Python side of helpers/config_path.php: read or write the config.xml paths pfres
 Call it inside a pfrest_module.session so the minion lock also covers these writes (V2, V4).
 """
 
+from __future__ import annotations
+
 import json
 from typing import Any
 

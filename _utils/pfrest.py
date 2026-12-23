@@ -6,6 +6,8 @@ never cache an id, resolve it from a natural key right before writing (find_one)
 after writing (write_checked). See docs/migration/plan.md (lot 2) and docs/rd/03-verrous.md (V1, V2, V3).
 """
 
+from __future__ import annotations
+
 import contextlib
 import fcntl
 import logging

@@ -8,6 +8,8 @@ The subject of generated user certificates comes from the pillar (pfsense:pki:dn
 values hard coded in cert_create.php; the CA serial is handled by pfSense.
 """
 
+from __future__ import annotations
+
 import base64
 from typing import Any
 

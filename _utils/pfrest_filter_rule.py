@@ -6,6 +6,8 @@ config.xml representation and the pfrest one, so get_rule / list_rules / the sta
 Natural key: descr + interface (or floating), like the FauxAPI backend; ids are positions.
 """
 
+from __future__ import annotations
+
 import re
 from typing import Any
 
