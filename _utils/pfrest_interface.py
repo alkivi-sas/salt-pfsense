@@ -5,6 +5,8 @@ Reads stay on the local config.xml: list_wan_interfaces / list_lan_interfaces ru
 time and rely on the config.xml ipaddr values (dhcp, pppoe). Writes are applied with interface/apply.
 """
 
+from __future__ import annotations
+
 from typing import Any
 
 from salt.exceptions import CommandExecutionError

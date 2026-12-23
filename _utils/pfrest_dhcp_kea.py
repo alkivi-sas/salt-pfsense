@@ -6,6 +6,8 @@ JSON is not modelled by pfrest and goes through config_path, the backend through
 services/dhcp_server/backend, last, so Kea never starts without its options. One DHCP apply follows.
 """
 
+from __future__ import annotations
+
 import copy
 from typing import Any
 

@@ -3,6 +3,8 @@ Lifecycle of the pfSense-pkg-RESTAPI package: pinned version, compatibility, ins
 least privilege list of the dedicated API user, key hash. See docs/migration/restapi.md (lot 3).
 """
 
+from __future__ import annotations
+
 import hashlib
 import re
 

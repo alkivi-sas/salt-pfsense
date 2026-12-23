@@ -5,6 +5,8 @@ Reads stay on the local config.xml: the module's identifier (custom field or has
 its meaning. pfrest does not model the custom identifier field, so jobs are resolved by command.
 """
 
+from __future__ import annotations
+
 from typing import Any
 
 import pfrest

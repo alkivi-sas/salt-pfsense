@@ -9,6 +9,8 @@ Apply mode (pillar pfsense:pfrest:apply):
 - deferred: writes stay pending until a pfsense_apply state applies the domain once (V3).
 """
 
+from __future__ import annotations
+
 import contextlib
 import functools
 from typing import Any, Iterator

@@ -7,6 +7,8 @@ copy comes from the local config.xml and apply() turns the difference into API c
 Natural key: parent_id (interface) + mac.
 """
 
+from __future__ import annotations
+
 from typing import Any
 
 from salt.exceptions import CommandExecutionError

@@ -6,6 +6,8 @@ The export uses the default export configuration of the server (installedpackage
 whose index is the export config id) and overrides the options the helpers set.
 """
 
+from __future__ import annotations
+
 from typing import Any
 
 from salt.exceptions import CommandExecutionError

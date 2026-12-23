@@ -6,6 +6,8 @@ objects, their equality (the natural key) and the state are unchanged. No associ
 is created, as with the FauxAPI backend.
 """
 
+from __future__ import annotations
+
 from typing import Any, Callable
 
 import pfrest

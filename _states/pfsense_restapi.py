@@ -13,6 +13,8 @@ States for the pfSense-pkg-RESTAPI lifecycle. Order them first in the firewall h
           - pfsense_restapi: pfrest-bootstrapped
 """
 
+from __future__ import annotations
+
 from typing import Any, Callable
 
 

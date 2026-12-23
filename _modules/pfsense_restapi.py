@@ -6,6 +6,8 @@ The API key comes from the pillar (pfsense:restapi:api_key, 64 hexadecimal chara
 passed as an argument, logged or returned.
 """
 
+from __future__ import annotations
+
 import json
 import logging
 import os

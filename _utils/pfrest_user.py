@@ -6,9 +6,11 @@ updates the FreeBSD account itself (local_user_set), so no Salt user.* call is n
 holds bcrypt hashes, which pfrest can not take: they go through a local helper (user_set_fields.php).
 """
 
+from __future__ import annotations
+
 import base64
 import secrets
-from typing import Any, Callable
+from typing import Any, Callable, Dict
 
 from salt.exceptions import CommandExecutionError
 
@@ -23,7 +25,7 @@ GROUPS = "user/groups"
 HELPER_FIELDS = {"password": "bcrypt-hash", "dashboardcolumns": "dashboardcolumns", "webguicss": "webguicss"}
 API_FIELDS = ("descr", "expires", "authorizedkeys", "ipsecpsk", "disabled", "priv")
 
-Helper = Callable[[str, dict[str, Any]], bool]
+Helper = Callable[[str, Dict[str, Any]], bool]
 
 
 def _api_body(attributes: dict[str, Any]) -> dict[str, Any]:

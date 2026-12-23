@@ -5,6 +5,8 @@ The minion runs on the firewall: PHP loads config.xml with pfSense's own parser 
 values), which gives exactly the structure FauxAPI's config_get returned.
 """
 
+from __future__ import annotations
+
 import json
 import subprocess
 from typing import Any

@@ -1,5 +1,7 @@
 """pfrest implementation of pfsense_alias (firewall/alias, natural key: name)."""
 
+from __future__ import annotations
+
 from typing import Any
 
 from salt.exceptions import CommandExecutionError, SaltInvocationError
