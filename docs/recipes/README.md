@@ -38,3 +38,4 @@ Chaque recette suit le même format en neuf sections. Les fichiers cités dans `
 | [44-rollback.md](44-rollback.md) | Retour arrière |
 | [45-troubleshooting.md](45-troubleshooting.md) | Dépannage |
 | [46-fauxapi-removal.md](46-fauxapi-removal.md) | Désinstaller FauxAPI |
+| [47-ipsec-vti-restart.md](47-ipsec-vti-restart.md) | Relancer un tunnel IPsec routé (VTI) |

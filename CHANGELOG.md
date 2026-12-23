@@ -12,6 +12,7 @@
 - **State `pfsense_apply`** pour l'application différée par domaine.
 - **Grains** `pfsense_base`, `pfsense_edition` et `pfrest_version`.
 - **Migration DHCP ISC → Kea** (`pfsense_dhcp_kea`), sur les deux backends.
+- **Relance d'un tunnel IPsec routé** (`pfsense_ipsec.restart_vti`), de 2.4.5 (stroke) à 2.5+ / CE / Plus (swanctl), avec ses garde-fous (recette 47).
 - **Outillage :**
   - environnement pipenv, pre-commit (black, flake8, mypy) et CI ;
   - tests unitaires, faux serveur pfrest validé par le contrat, tests des helpers PHP ;
