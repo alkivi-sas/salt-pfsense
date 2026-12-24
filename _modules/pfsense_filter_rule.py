@@ -17,8 +17,11 @@ import time
 import salt.utils.files
 import salt.utils.stringutils
 import pfsense
-import pfrest_filter_rule
-import pfrest_module
+try:
+    import pfrest_filter_rule
+    import pfrest_module
+except SyntaxError:  # Python 2 (pfSense 2.4.4): FauxAPI only
+    import pfrest_disabled as pfrest_module
 from salt.exceptions import (
     CommandExecutionError,
     SaltInvocationError,

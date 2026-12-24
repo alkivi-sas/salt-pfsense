@@ -16,9 +16,12 @@ import logging
 
 # Import Salt libs
 import pfsense
-import pfrest_module
-import pfsense_config_path
-import pfsense_local
+try:
+    import pfrest_module
+    import pfsense_config_path
+    import pfsense_local
+except SyntaxError:  # Python 2 (pfSense 2.4.4): FauxAPI only
+    import pfrest_disabled as pfrest_module
 from salt.exceptions import (
     CommandExecutionError,
 )

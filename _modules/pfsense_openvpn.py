@@ -18,8 +18,11 @@ import json
 import salt.utils.files
 import salt.utils.stringutils
 import pfsense
-import pfrest_module
-import pfsense_local
+try:
+    import pfrest_module
+    import pfsense_local
+except SyntaxError:  # Python 2 (pfSense 2.4.4): FauxAPI only
+    import pfrest_disabled as pfrest_module
 from salt.exceptions import (
     CommandExecutionError,
     SaltInvocationError,

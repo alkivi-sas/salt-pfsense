@@ -37,7 +37,10 @@ import logging
 
 # Import Salt libs
 import pfsense
-import pfsense_local
+try:
+    import pfsense_local
+except SyntaxError:  # Python 2 (pfSense 2.4.4): FauxAPI only
+    pfsense_local = None
 from salt.exceptions import SaltInvocationError
 
 logger = logging.getLogger(__name__)

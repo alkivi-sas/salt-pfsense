@@ -22,6 +22,7 @@
 ### Corrections
 
 - Import sous Python 3.7 / 3.8 (pfSense 2.4.5 à 2.6) : `from __future__ import annotations` dans les `_utils/pfrest*`, `pfsense_local`, `pfsense_config_path` et les modules / states `pfsense_apply` et `pfsense_restapi`. Sans lui, `X | None` levait une TypeError à l'import et le loader Salt écartait tous les modules `pfsense_*` sans erreur. Test `tests/test_py37_compat.py`.
+- Chargement sous Python 2.7 (pfSense 2.4.4, FauxAPI seul) : les `pfsense_*` importent les `_utils` Python 3 dans un `try/except SyntaxError` qui se replie sur `pfrest_disabled` (backend toujours FauxAPI). Avant, `invalid syntax (pfrest_certificate.py, line 27)` faisait écarter tous les modules `pfsense_*` par le loader. Test `tests/test_py2_compat.py`.
 - `pfsense_be` : chemin du helper (`/opt/helpers`).
 - `pfsense_ssh` : journalisation sur les fichiers de clés invalides.
 - `pfsense_wireguard` : message de clé publique en double.
