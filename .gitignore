@@ -2,3 +2,4 @@
 .claude/worktrees
 docs/rd/private/
 .venv/
+__pycache__/
